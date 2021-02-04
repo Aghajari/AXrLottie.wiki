@@ -1,5 +1,5 @@
 **1.0.6 :**
-- DynamicProperties added to AXrLottieProperty!
+- [DynamicProperties](https://github.com/Aghajari/AXrLottie#dynamicproperties) added to AXrLottieProperty!
 - Some improvements & Bugs fixed
 
 **1.0.5 :**
@@ -15,7 +15,7 @@
 
 **1.0.2 :**
 - Updated to the latest version of [rlottie](https://github.com/Samsung/rlottie)
-- [AXrLottieMarker](#markers) added.
+- [AXrLottieMarker](https://github.com/Aghajari/AXrLottie#markers) added.
 - StrokeColor added to AXrLottieProperty.
 - configureModelCacheSize added to AXrLottie. (Method)
 - Now AXrLottieLayerInfo contains the type of layer.
