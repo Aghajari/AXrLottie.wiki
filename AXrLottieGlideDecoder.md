@@ -69,6 +69,16 @@ Glide.with(this)
         )
         .into(imageView);
 ```
+
+## AXrLottieGlideOptions
+- **ENABLED** : Determines whether the request is related to AXrLottie or not. **(Required)**
+- **NAME** : Specifies the cache name. **(Required)**
+- **EXTENSION** : Specifies the type of file format. (default = `.json`)
+- **NETWORK** : Used only to specify the cache path. (default = TRUE)
+- **AUTO_START** : Determines whether the animation starts immediately or not. (default = TRUE)
+- **Size** : Customizes the size of the lottie drawable.
+- **OPTIONS** : Can be used to activate other AXrLottie options.
+
 ## Extension
 As default AXrLottie supports `.zip` and `.json` and the default extension is `.json`!
 
