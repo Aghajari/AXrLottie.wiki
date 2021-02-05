@@ -1,3 +1,8 @@
+**1.1.0 :**
+- New Optional library! [AXrLottieGlideDecoder](https://github.com/Aghajari/AXrLottie/wiki/AXrLottieGlideDecoder)
+- SetDefaultOptions added to AXrLottie
+- OnError,OnLoaded added to OnLottieLoaderListener
+
 **1.0.6 :**
 - [DynamicProperties](https://github.com/Aghajari/AXrLottie#dynamicproperties) added to AXrLottieProperty!
 - Some improvements & Bugs fixed
