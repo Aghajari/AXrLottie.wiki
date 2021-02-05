@@ -1,4 +1,3 @@
-# AXrLottieGlideDecoder
 AXrLottieGlideDecoder is a [Glide](https://github.com/bumptech/glide) integration library for displaying AXrLottieDrawable.
 
 ## Installation
