@@ -76,7 +76,7 @@ Glide.with(this)
 - **EXTENSION** : Specifies the type of file format. (default = `.json`)
 - **NETWORK** : Used only to specify the cache path. (default = TRUE)
 - **AUTO_START** : Determines whether the animation starts immediately or not. (default = TRUE)
-- **Size** : Customizes the size of the lottie drawable.
+- **SIZE** : Customizes the size of the lottie drawable.
 - **OPTIONS** : Can be used to activate other AXrLottie options.
 
 ## Extension
