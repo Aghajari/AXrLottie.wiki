@@ -2,10 +2,10 @@ AXrLottieGlideDecoder is a [Glide](https://github.com/bumptech/glide) integratio
 
 ## Installation
 ```gradle
-def GLIDE_VERSION = "4.12.0"
 // AXrLottieGlideDecoder
-implementation 'io.github.aghajari:AXrLottieGlideDecoder:1.2.0'
+implementation 'io.github.aghajari:AXrLottieGlideDecoder:1.4.0'
 // glide 4.10.0+
+def GLIDE_VERSION = "4.14.0"
 implementation "com.github.bumptech.glide:glide:${GLIDE_VERSION}"
 annotationProcessor "com.github.bumptech.glide:compiler:${GLIDE_VERSION}"
 ```
