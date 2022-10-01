@@ -1,3 +1,17 @@
+**1.4.0 :**
+- Updated to the latest version of rlottie (1 Oct, 2022)
+- [#20](https://github.com/Aghajari/AXrLottie/issues/20) Fixed
+- [#19](https://github.com/Aghajari/AXrLottie/issues/19) Fixed
+
+**1.3.1 :**
+- Loading native library on very old devices fixed (Hopefully) ([#15](https://github.com/Aghajari/AXrLottie/issues/15))
+- [#16](https://github.com/Aghajari/AXrLottie/issues/16) Fixed
+
+**1.2.0 :**
+- Moved from JCenter to mavenCentral
+- Synced with latest version of [rlottie](https://github.com/Samsung/rlottie)
+- Some improvements & Bugs fixed
+
 **1.1.0 :**
 - New Optional library! [AXrLottieGlideDecoder](https://github.com/Aghajari/AXrLottie/wiki/AXrLottieGlideDecoder)
 - SetDefaultOptions added to AXrLottie
